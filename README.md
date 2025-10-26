@@ -100,7 +100,7 @@ Please follow PEP8 standards and include brief docstrings where applicable.
 ## 👤 Author
 
 **Abdullah Khushi**
-*AI Engineer | DevTracks*
+*AI Engineer *
 
 ---
 
